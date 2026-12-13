@@ -383,7 +383,7 @@ export function App() {
       <footer className="mx-auto max-w-[1440px] border-t border-slate-200/70 px-4 py-6 text-center text-xs text-slate-500 sm:px-6 dark:border-slate-800">
         <div className="flex flex-col items-center justify-between gap-2 sm:flex-row">
           <span>
-            Project 1: Retail &amp; E-Commerce Sales Performance Dashboard • Cleaned via Python (pandas) • Modeled in Oracle SQL Star Schema • Reconciled at 0.0000% variance
+            Project No: 1 — Sales Performance Dashboard (HCLTech Career Shaper) • Cleaned via Python (pandas) • Modeled in Oracle SQL Star Schema • Reconciled at 0.0000% variance
           </span>
           <span className="font-semibold text-slate-700 dark:text-slate-300">
             Name: Rishank • Section: B • Roll No: 250032530156

@@ -1,4 +1,7 @@
-# Sales Performance Dashboard (Retail & E-Commerce)
+# Project No: 1 — Sales Performance Dashboard (HCLTech Career Shaper)
+
+**Student:** Rishank &nbsp;|&nbsp; **Section:** B &nbsp;|&nbsp; **Roll No:** `250032530156`  
+**Live Dashboard:** https://sales-performance-dashboard-mu.vercel.app &nbsp;|&nbsp; **Dataset Proof PDF:** `Dataset_Proof_and_Metadata_Report.pdf` &nbsp;|&nbsp; **Tech Stack PDF:** `Project_1_Tech_Stack_and_Frontend.pdf`
 
 An industry-grade **Sales Performance Dashboard** built on the `retail_customer_sales_dataset.csv` dataset (`7,084` raw rows → `7,000` reconciled transactions across 2023–2024), combining **Python (pandas) data cleaning**, an **Oracle SQL Star Schema warehouse**, **Power BI DAX/M blueprints**, and a **Vercel-ready interactive React + TypeScript analytics dashboard**.
 

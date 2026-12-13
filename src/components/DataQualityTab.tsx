@@ -198,7 +198,7 @@ export function DataQualityTab({
             {
               title: "DIM_CUSTOMER",
               rows: "1,576 rows",
-              cols: ["PK Customer_ID", "Age (18–65)", "Gender", "Income", "Customer_Segment"],
+              cols: ["PK Customer_ID", "Age (18–72)", "Gender", "Income", "Customer_Segment"],
             },
             {
               title: "DIM_PRODUCT",
