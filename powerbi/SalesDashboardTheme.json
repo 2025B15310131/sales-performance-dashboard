@@ -1,0 +1,25 @@
+{
+  "name": "Retail Sales Executive Theme",
+  "dataColors": [
+    "#4F46E5",
+    "#10B981",
+    "#F59E0B",
+    "#0EA5E9",
+    "#8B5CF6",
+    "#EC4899",
+    "#14B8A6",
+    "#64748B"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#4F46E5",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 12 }],
+        "title": [{ "fontFamily": "Segoe UI", "fontSize": 12, "fontColor": { "solid": { "color": "#0F172A" } } }]
+      }
+    }
+  }
+}
