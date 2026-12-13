@@ -1,0 +1,49 @@
+Geo_ID,Region,State,City
+GEO100,East,Bihar,Bhagalpur
+GEO101,East,Bihar,Gaya
+GEO102,East,Bihar,Patna
+GEO103,East,Jharkhand,Dhanbad
+GEO104,East,Jharkhand,Jamshedpur
+GEO105,East,Jharkhand,Ranchi
+GEO106,East,Odisha,Bhubaneswar
+GEO107,East,Odisha,Cuttack
+GEO108,East,Odisha,Rourkela
+GEO109,East,West Bengal,Durgapur
+GEO110,East,West Bengal,Howrah
+GEO111,East,West Bengal,Kolkata
+GEO112,North,Delhi,Dwarka
+GEO113,North,Delhi,New Delhi
+GEO114,North,Delhi,Rohini
+GEO115,North,Haryana,Faridabad
+GEO116,North,Haryana,Gurugram
+GEO117,North,Haryana,Panipat
+GEO118,North,Punjab,Amritsar
+GEO119,North,Punjab,Jalandhar
+GEO120,North,Punjab,Ludhiana
+GEO121,North,Uttar Pradesh,Kanpur
+GEO122,North,Uttar Pradesh,Lucknow
+GEO123,North,Uttar Pradesh,Noida
+GEO124,South,Andhra Pradesh,Guntur
+GEO125,South,Andhra Pradesh,Vijayawada
+GEO126,South,Andhra Pradesh,Visakhapatnam
+GEO127,South,Karnataka,Bengaluru
+GEO128,South,Karnataka,Hubli
+GEO129,South,Karnataka,Mysuru
+GEO130,South,Kerala,Kochi
+GEO131,South,Kerala,Kozhikode
+GEO132,South,Kerala,Thiruvananthapuram
+GEO133,South,Tamil Nadu,Chennai
+GEO134,South,Tamil Nadu,Coimbatore
+GEO135,South,Tamil Nadu,Madurai
+GEO136,West,Goa,Margao
+GEO137,West,Goa,Panaji
+GEO138,West,Goa,Vasco da Gama
+GEO139,West,Gujarat,Ahmedabad
+GEO140,West,Gujarat,Surat
+GEO141,West,Gujarat,Vadodara
+GEO142,West,Maharashtra,Mumbai
+GEO143,West,Maharashtra,Nagpur
+GEO144,West,Maharashtra,Pune
+GEO145,West,Rajasthan,Jaipur
+GEO146,West,Rajasthan,Jodhpur
+GEO147,West,Rajasthan,Udaipur

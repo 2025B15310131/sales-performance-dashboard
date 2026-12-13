@@ -1,0 +1,26 @@
+Product_ID,Product,Product_Category
+PROD100,Cotton T-Shirt,Clothing
+PROD101,Denim Jacket,Clothing
+PROD102,Formal Shirt,Clothing
+PROD103,Running Shoes,Clothing
+PROD104,Winter Jacket,Clothing
+PROD105,Bluetooth Speaker,Electronics
+PROD106,LED Monitor,Electronics
+PROD107,Laptop Stand,Electronics
+PROD108,USB-C Hub,Electronics
+PROD109,Wireless Mouse,Electronics
+PROD110,Bean Bag,Furniture
+PROD111,Bookshelf,Furniture
+PROD112,Filing Cabinet,Furniture
+PROD113,Office Chair,Furniture
+PROD114,Study Table,Furniture
+PROD115,Almonds 500g,Grocery
+PROD116,Basmati Rice 5kg,Grocery
+PROD117,Green Tea Pack,Grocery
+PROD118,Honey Jar,Grocery
+PROD119,Olive Oil 1L,Grocery
+PROD120,A4 Paper Ream,Office Supplies
+PROD121,Desk Organizer,Office Supplies
+PROD122,Printer Ink Cartridge,Office Supplies
+PROD123,Stapler,Office Supplies
+PROD124,Whiteboard Marker Set,Office Supplies

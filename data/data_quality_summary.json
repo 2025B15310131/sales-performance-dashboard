@@ -1,0 +1,341 @@
+{
+  "dataset": {
+    "raw_file": "retail_customer_sales_dataset.csv",
+    "raw_rows": 7084,
+    "cleaned_rows": 7000,
+    "duplicate_rows_removed": 84,
+    "exact_duplicate_rows": 61,
+    "duplicate_transaction_ids": 84,
+    "unique_customers": 1576,
+    "unique_products": 25,
+    "unique_locations": 48,
+    "date_min": "2023-01-01",
+    "date_max": "2024-12-31"
+  },
+  "reconciliation": {
+    "raw_csv_total_sales_gross": 77519271.09,
+    "raw_csv_duplicate_sales_removed": 788081.82,
+    "baseline_dedup_sales": 76731189.27,
+    "cleaned_csv_total_sales": 76731189.27,
+    "star_schema_fact_total_sales": 76731189.27,
+    "variance_pct": 0.0,
+    "within_0_1_pct_threshold": true,
+    "cleaned_total_cost": 51603306.61,
+    "cleaned_total_profit": 25127882.66,
+    "profit_margin_pct": 32.75,
+    "cleaned_total_units": 21068,
+    "return_rate_pct": 12.57,
+    "avg_customer_rating": 3.09,
+    "avg_order_value": 10961.6
+  },
+  "test_cases_fixed": {
+    "nulls_in_raw_csv": {
+      "Delivery_Date": 106,
+      "Age": 142,
+      "Income": 253,
+      "Discount": 71,
+      "Customer_Rating": 428,
+      "Satisfaction_Level": 179
+    },
+    "remaining_nulls_after_cleaning": 0,
+    "mixed_order_date_formats": {
+      "YYYY-MM-DD": 6531,
+      "MM-DD-YYYY": 157,
+      "DD/MM/YYYY": 157,
+      "DD-Mon-YYYY": 155
+    },
+    "mixed_delivery_date_formats": {
+      "YYYY-MM-DD": 6440,
+      "DD-Mon-YYYY": 152,
+      "DD/MM/YYYY": 152,
+      "MM-DD-YYYY": 151,
+      "missing": 105
+    },
+    "region_typos_and_casing_fixed": 156,
+    "gender_casing_and_abbr_fixed": 266,
+    "age_outliers_fixed": 6,
+    "age_nulls_imputed": 140,
+    "income_outliers_fixed": 9,
+    "income_nulls_imputed": 245,
+    "discount_anomalies_recovered": 76,
+    "delivery_before_order_fixed": 15,
+    "delivery_nulls_imputed": 105,
+    "rating_nulls_imputed": 420,
+    "satisfaction_nulls_derived": 175,
+    "negative_sales_count": 0,
+    "negative_profit_count": 0,
+    "profit_formula_mismatch_count": 0
+  },
+  "top_10_products": [
+    {
+      "Product": "LED Monitor",
+      "Product_Category": "Electronics",
+      "sales": 7859851.28,
+      "profit": 2594430.07,
+      "orders": 402,
+      "units": 1204,
+      "avg_rating": 3.1,
+      "returns": 48
+    },
+    {
+      "Product": "Wireless Mouse",
+      "Product_Category": "Electronics",
+      "sales": 7742278.92,
+      "profit": 2495279.31,
+      "orders": 399,
+      "units": 1223,
+      "avg_rating": 3.19,
+      "returns": 51
+    },
+    {
+      "Product": "USB-C Hub",
+      "Product_Category": "Electronics",
+      "sales": 7523589.74,
+      "profit": 2505695.77,
+      "orders": 419,
+      "units": 1220,
+      "avg_rating": 3.1,
+      "returns": 55
+    },
+    {
+      "Product": "Laptop Stand",
+      "Product_Category": "Electronics",
+      "sales": 7347640.69,
+      "profit": 2404988.08,
+      "orders": 384,
+      "units": 1154,
+      "avg_rating": 3.07,
+      "returns": 51
+    },
+    {
+      "Product": "Bluetooth Speaker",
+      "Product_Category": "Electronics",
+      "sales": 7166196.76,
+      "profit": 2351826.27,
+      "orders": 371,
+      "units": 1173,
+      "avg_rating": 3.16,
+      "returns": 34
+    },
+    {
+      "Product": "Filing Cabinet",
+      "Product_Category": "Furniture",
+      "sales": 5880199.69,
+      "profit": 1887417.49,
+      "orders": 207,
+      "units": 650,
+      "avg_rating": 3.01,
+      "returns": 25
+    },
+    {
+      "Product": "Study Table",
+      "Product_Category": "Furniture",
+      "sales": 5493977.41,
+      "profit": 1820756.36,
+      "orders": 196,
+      "units": 567,
+      "avg_rating": 3.06,
+      "returns": 26
+    },
+    {
+      "Product": "Bean Bag",
+      "Product_Category": "Furniture",
+      "sales": 5479646.08,
+      "profit": 1825083.14,
+      "orders": 212,
+      "units": 612,
+      "avg_rating": 3.09,
+      "returns": 24
+    },
+    {
+      "Product": "Office Chair",
+      "Product_Category": "Furniture",
+      "sales": 4941685.01,
+      "profit": 1618803.01,
+      "orders": 195,
+      "units": 613,
+      "avg_rating": 3.11,
+      "returns": 25
+    },
+    {
+      "Product": "Bookshelf",
+      "Product_Category": "Furniture",
+      "sales": 4262385.69,
+      "profit": 1395544.77,
+      "orders": 169,
+      "units": 519,
+      "avg_rating": 3.08,
+      "returns": 29
+    }
+  ],
+  "monthly_trend": [
+    {
+      "Order_Month": "2023-01",
+      "sales": 2907517.35,
+      "profit": 923788.69,
+      "orders": 287,
+      "units": 846
+    },
+    {
+      "Order_Month": "2023-02",
+      "sales": 3580300.36,
+      "profit": 1113970.78,
+      "orders": 291,
+      "units": 938
+    },
+    {
+      "Order_Month": "2023-03",
+      "sales": 3250766.55,
+      "profit": 1058559.41,
+      "orders": 301,
+      "units": 909
+    },
+    {
+      "Order_Month": "2023-04",
+      "sales": 3096640.1,
+      "profit": 974232.89,
+      "orders": 296,
+      "units": 849
+    },
+    {
+      "Order_Month": "2023-05",
+      "sales": 3115314.82,
+      "profit": 1032973.22,
+      "orders": 301,
+      "units": 944
+    },
+    {
+      "Order_Month": "2023-06",
+      "sales": 3669431.5,
+      "profit": 1200641.02,
+      "orders": 296,
+      "units": 935
+    },
+    {
+      "Order_Month": "2023-07",
+      "sales": 3331383.16,
+      "profit": 1097417.76,
+      "orders": 307,
+      "units": 915
+    },
+    {
+      "Order_Month": "2023-08",
+      "sales": 3764843.78,
+      "profit": 1220446.24,
+      "orders": 303,
+      "units": 964
+    },
+    {
+      "Order_Month": "2023-09",
+      "sales": 2600916.49,
+      "profit": 838146.77,
+      "orders": 283,
+      "units": 834
+    },
+    {
+      "Order_Month": "2023-10",
+      "sales": 3071912.51,
+      "profit": 987593.61,
+      "orders": 299,
+      "units": 835
+    },
+    {
+      "Order_Month": "2023-11",
+      "sales": 3265981.71,
+      "profit": 1071530.27,
+      "orders": 291,
+      "units": 873
+    },
+    {
+      "Order_Month": "2023-12",
+      "sales": 3000630.96,
+      "profit": 990208.65,
+      "orders": 270,
+      "units": 775
+    },
+    {
+      "Order_Month": "2024-01",
+      "sales": 3188503.22,
+      "profit": 1059557.96,
+      "orders": 277,
+      "units": 806
+    },
+    {
+      "Order_Month": "2024-02",
+      "sales": 2864139.68,
+      "profit": 945812.5,
+      "orders": 296,
+      "units": 931
+    },
+    {
+      "Order_Month": "2024-03",
+      "sales": 3374833.74,
+      "profit": 1119596.08,
+      "orders": 321,
+      "units": 946
+    },
+    {
+      "Order_Month": "2024-04",
+      "sales": 2886125.89,
+      "profit": 952465.88,
+      "orders": 277,
+      "units": 841
+    },
+    {
+      "Order_Month": "2024-05",
+      "sales": 3770424.22,
+      "profit": 1232784.38,
+      "orders": 310,
+      "units": 946
+    },
+    {
+      "Order_Month": "2024-06",
+      "sales": 2322091.44,
+      "profit": 758508.53,
+      "orders": 248,
+      "units": 736
+    },
+    {
+      "Order_Month": "2024-07",
+      "sales": 3720277.37,
+      "profit": 1254861.81,
+      "orders": 281,
+      "units": 881
+    },
+    {
+      "Order_Month": "2024-08",
+      "sales": 2787657.16,
+      "profit": 892211.14,
+      "orders": 295,
+      "units": 875
+    },
+    {
+      "Order_Month": "2024-09",
+      "sales": 3196098.61,
+      "profit": 1076674.7,
+      "orders": 276,
+      "units": 823
+    },
+    {
+      "Order_Month": "2024-10",
+      "sales": 3857735.51,
+      "profit": 1282045.42,
+      "orders": 314,
+      "units": 946
+    },
+    {
+      "Order_Month": "2024-11",
+      "sales": 2794637.62,
+      "profit": 948199.92,
+      "orders": 274,
+      "units": 806
+    },
+    {
+      "Order_Month": "2024-12",
+      "sales": 3313025.52,
+      "profit": 1095655.03,
+      "orders": 306,
+      "units": 914
+    }
+  ]
+}
