@@ -42,5 +42,5 @@ Because Microsoft Power BI Desktop only runs on Windows, follow these exact step
    - **Regional Drill-Down**: **Clustered bar chart** → Y-axis hierarchy: `Region` → `State` → `City` (enables drill-down arrows!), X-axis: `Total Sales`.
    - **Top 10 Products**: **Clustered bar chart** → Y-axis: `dim_products[Product]`, X-axis: `Total Sales` → in **Filters pane**, set `Product` Filter Type = **Top N (Top 10)** by Value = `Total Sales`.
    - **Category Share**: **Donut chart** → Legend: `dim_products[Product_Category]`, Values: `Total Sales`.
-4. **Add Footer**: Insert a **Text Box** at the bottom: `Project 1: Sales Performance Dashboard | Name: Rishank | Section: B | Roll No: 250032530156`.
+4. **Add Footer**: Insert a **Text Box** at the bottom: `Project 1: Sales Performance Dashboard | Name: Rishank | Section: AIML B | Roll No: 250032530156`.
 5. Click **File → Save As** → `Sales_Performance_Dashboard.pbix` and commit/upload it!

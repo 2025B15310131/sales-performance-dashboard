@@ -386,7 +386,7 @@ export function App() {
             Project No: 1 — Sales Performance Dashboard (HCLTech Career Shaper) • Cleaned via Python (pandas) • Modeled in Oracle SQL Star Schema • Reconciled at 0.0000% variance
           </span>
           <span className="font-semibold text-slate-700 dark:text-slate-300">
-            Name: Rishank • Section: B • Roll No: 250032530156
+            Name: Rishank • Section: AIML B • Roll No: 250032530156
           </span>
         </div>
       </footer>
