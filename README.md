@@ -54,6 +54,8 @@ sales-performance-dashboard/
 │   └── INSIGHTS_SUMMARY.md
 ├── public/data/sales_data.json                 # Compact dataset served by Vercel dashboard
 ├── src/                                        # Vite + React + TypeScript + Tailwind dashboard
+├── streamlit_app.py                            # Python Streamlit + Plotly interactive dashboard
+├── requirements.txt                            # Python dependencies (pandas, streamlit, plotly)
 ├── package.json
 └── vercel.json
 ```
@@ -79,12 +81,16 @@ sales-performance-dashboard/
 
 ## Quick Start & Deployment (GitHub + Vercel)
 
-### 1. Run Locally
+### 1. Run Locally (React/Vercel OR Streamlit)
 ```bash
 # Re-run Python cleaning & reconciliation pipeline (optional)
 python3 scripts/clean_sales_data.py
 
-# Start interactive dashboard
+# Option A: Run Python Streamlit Dashboard
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+
+# Option B: Run React + Vite Dashboard
 npm install
 npm run dev
 ```
